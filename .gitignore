@@ -1,0 +1,64 @@
+# Terraform State Files
+
+*.tfstate
+*.tfstate.*
+
+# Terraform Cache Directory
+
+.terraform/
+
+# Terraform Lock File (Optional)
+
+# Uncomment if you do not want to track provider versions
+
+# .terraform.lock.hcl
+
+# Variable Files Containing Secrets
+
+*.tfvars
+*.tfvars.json
+
+# Override Files
+
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform Crash Logs
+
+crash.log
+crash.*.log
+
+# Sensitive Files
+
+terraform.rc
+.terraformrc
+
+# Local Environment Files
+
+.env
+.env.*
+
+# VS Code Settings
+
+.vscode/
+
+# IntelliJ / JetBrains
+
+.idea/
+
+# MacOS Files
+
+.DS_Store
+
+# Windows Files
+
+Thumbs.db
+desktop.ini
+
+# Backup Files
+
+*.bak
+*.tmp
+*.swp
